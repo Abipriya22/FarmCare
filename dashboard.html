@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard | FarmCare — Livestock Manager</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="images.css">
+    <script src="js/auth.js" defer></script>
+    <script src="js/cattle.js" defer></script>
+    <script src="js/vaccination.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <img class="logo" src="images/newlogo.png" alt="FarmCare Logo">
+          <div class="brand-text">
+            <div class="title">FarmCare — Livestock Manager</div>
+            <div class="tag">Healthy herds. Better yield.</div>
+          </div>
+        </div>
+
+        <nav class="main-nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="active"><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="cattle.html">Cattle</a></li>
+            <li><a href="vaccination.html">Vaccination</a></li>
+            <li><a href="diet.html">Diet</a></li>
+            <li><a href="reports.html">Reports</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-cta">
+          <button class="btn btn-outline logout-btn">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="dashboard">
+      <div class="container">
+        <h1 class="dashboard-title">Dashboard</h1>
+        
+        <div class="stats-grid">
+          <div class="stat-card cattle">
+            <h3>Total Cattle</h3>
+            <div class="stat-number">2</div>
+          </div>
+          
+          <div class="stat-card vaccinations">
+            <h3>Upcoming Vaccinations</h3>
+            <div class="stat-number warning">2</div>
+          </div>
+          
+          <div class="stat-card alerts">
+            <h3>Health Alerts</h3>
+            <div class="stat-number danger">1</div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="records-section">
+            <h2>Recent Health Records</h2>
+            <p class="empty-state">No records yet. Try adding one from the Cattle page.</p>
+          </div>
+
+          <div class="actions-section">
+            <h2>Quick Actions</h2>
+            <div class="actions-grid">
+              <a href="register.html" class="action-btn primary">Register Cattle</a>
+              <a href="cattle.html" class="action-btn outline">Add Health Record</a>
+              <a href="vaccination.html" class="action-btn accent">View Vaccination</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="copyright">© 2025 FarmCare — Built with <span class="heart">♥</span> for farmers</div>
+      </div>
+    </footer>
+  </body>
+</html>

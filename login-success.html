@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Login Success - FarmCare</title>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="images.css">
+        <style>
+            .success-container {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                min-height: 60vh;
+                text-align: center;
+                padding: 40px 20px;
+            }
+
+            .success-icon {
+                font-size: 100px;
+                animation: bounce 0.6s ease-in-out infinite;
+                margin-bottom: 30px;
+            }
+
+            @keyframes bounce {
+                0%, 100% {
+                    transform: translateY(0);
+                }
+                50% {
+                    transform: translateY(-20px);
+                }
+            }
+
+            .success-message {
+                margin-bottom: 20px;
+            }
+
+            .success-message h1 {
+                font-size: 48px;
+                color: #0b6b52;
+                margin-bottom: 15px;
+            }
+
+            .success-message p {
+                font-size: 24px;
+                color: #159a6b;
+                margin-bottom: 10px;
+                font-weight: 500;
+            }
+
+            .emoji-row {
+                font-size: 60px;
+                letter-spacing: 15px;
+                margin-bottom: 30px;
+                animation: pulse 1s ease-in-out infinite;
+            }
+
+            @keyframes pulse {
+                0%, 100% {
+                    opacity: 1;
+                }
+                50% {
+                    opacity: 0.7;
+                }
+            }
+
+            .redirect-info {
+                font-size: 16px;
+                color: #666;
+                margin-top: 30px;
+            }
+
+            .redirect-info strong {
+                color: #0b6b52;
+            }
+        </style>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container header-inner">
+                <div class="brand">
+                    <img class="logo" src="images/newlogo.png" alt="FarmCare Logo">
+                    <div class="brand-text">
+                        <div class="title">FarmCare — Livestock Manager</div>
+                        <div class="tag">Healthy herds. Better yield.</div>
+                    </div>
+                </div>
+
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="register.html">Register</a></li>
+                        <li><a href="cattle.html">Cattle</a></li>
+                        <li><a href="vaccination.html">Vaccination</a></li>
+                        <li><a href="diet.html">Diet</a></li>
+                        <li><a href="reports.html">Reports</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <div class="container">
+                <div class="success-container">
+                    <div class="success-icon">✅</div>
+                    <div class="success-message">
+                        <h1>You're Successfully Logged In!</h1>
+                        <p>Welcome to FarmCare</p>
+                    </div>
+                    <div class="emoji-row">🐄 🌾 💚</div>
+                    <div class="redirect-info">
+                        <p>Redirecting to your dashboard in <strong><span id="countdown">3</span></strong> seconds...</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div class="copyright">© 2025 FarmCare — Built with <span class="heart">♥</span> for farmers</div>
+            </div>
+        </footer>
+
+        <script>
+            let count = 3;
+            const countdownElement = document.getElementById('countdown');
+            
+            const interval = setInterval(() => {
+                count--;
+                countdownElement.textContent = count;
+                if (count === 0) {
+                    clearInterval(interval);
+                    window.location.href = 'dashboard.html';
+                }
+            }, 1000);
+        </script>
+    </body>
+</html>

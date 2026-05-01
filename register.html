@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Register New Cattle | FarmCare — Livestock Manager</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="images.css">
+    <script src="js/auth.js" defer></script>
+    <script src="js/cattle.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <img class="logo" src="images/newlogo.png" alt="FarmCare Logo">
+          <div class="brand-text">
+            <div class="title">FarmCare — Livestock Manager</div>
+            <div class="tag">Healthy herds. Better yield.</div>
+          </div>
+        </div>
+
+        <nav class="main-nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li class="active"><a href="register.html">Register</a></li>
+            <li><a href="cattle.html">Cattle</a></li>
+            <li><a href="vaccination.html">Vaccination</a></li>
+            <li><a href="diet.html">Diet</a></li>
+            <li><a href="reports.html">Reports</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-cta">
+          <button class="btn btn-outline logout-btn">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="register-page">
+      <div class="container">
+        <div class="form-card">
+          <h1>Register New Cattle</h1>
+          
+          <form id="registration-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name">Cattle Name</label>
+                <input type="text" id="name" name="name" class="form-input" required>
+              </div>
+
+              <div class="form-group">
+                <label for="breed">Breed</label>
+                <select id="breed" name="breed" class="form-select" required>
+                  <option value="">Select breed</option>
+                  <option value="Holstein-Friesian">Holstein-Friesian</option>
+                  <option value="Jersey">Jersey</option>
+                  <option value="Brown Swiss">Brown Swiss</option>
+                  <option value="Angus">Angus</option>
+                  <option value="Hereford">Hereford</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="age">Age (years)</label>
+                <input type="number" id="age" name="age" class="form-input" required min="0" max="30" step="0.5">
+              </div>
+
+              <div class="form-group">
+                <label for="weight">Weight (kg)</label>
+                <input type="number" id="weight" name="weight" class="form-input" required min="0" max="2000">
+              </div>
+
+              <div class="form-group">
+                <label for="gender">Gender</label>
+                <select id="gender" name="gender" class="form-select" required>
+                  <option value="">Select gender</option>
+                  <option value="Female">Female</option>
+                  <option value="Male">Male</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="healthStatus">Health Status</label>
+                <select id="healthStatus" name="healthStatus" class="form-select" required>
+                  <option value="">Select status</option>
+                  <option value="Healthy">Healthy</option>
+                  <option value="Under Treatment">Under Treatment</option>
+                  <option value="Needs Attention">Needs Attention</option>
+                </select>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="notes">Additional Notes</label>
+                <textarea id="notes" name="notes" class="form-input" rows="3"></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary large">Register Cattle</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="copyright">© 2025 FarmCare — Built with <span class="heart">♥</span> for farmers</div>
+      </div>
+    </footer>
+  </body>
+</html>

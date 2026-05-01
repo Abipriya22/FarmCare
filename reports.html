@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reports | FarmCare — Livestock Manager</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="images.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/auth.js" defer></script>
+    <script src="js/cattle.js" defer></script>
+    <script src="js/vaccination.js" defer></script>
+    <script src="js/reports.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <img class="logo" src="images/newlogo.png" alt="FarmCare Logo">
+          <div class="brand-text">
+            <div class="title">FarmCare — Livestock Manager</div>
+            <div class="tag">Healthy herds. Better yield.</div>
+          </div>
+        </div>
+
+        <nav class="main-nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="cattle.html">Cattle</a></li>
+            <li><a href="vaccination.html">Vaccination</a></li>
+            <li><a href="diet.html">Diet</a></li>
+            <li class="active"><a href="reports.html">Reports</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-cta">
+          <button class="btn btn-outline logout-btn">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="reports-page">
+      <div class="container">
+        <div class="page-card">
+          <h1>Reports</h1>
+
+          <div class="stats-grid reports-kpis">
+            <div class="stat-card">
+              <h3>Milk Yield (last 7 days)</h3>
+              <div class="stat-number">32 L</div>
+            </div>
+            <div class="stat-card">
+              <h3>Vaccination Rate</h3>
+              <div class="stat-number">78%</div>
+            </div>
+            <div class="stat-card">
+              <h3>Health Compliance</h3>
+              <div class="stat-number">91%</div>
+            </div>
+          </div>
+
+          <div class="chart-area">
+            <div class="chart-note">Graph placeholder — integrate Chart.js for live charts</div>
+            <canvas id="reportsChart" height="120"></canvas>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="copyright">© 2025 FarmCare — Built with <span class="heart">♥</span> for farmers</div>
+      </div>
+    </footer>
+
+    <script>
+      // Simple demo chart to show on the Reports page
+      const ctx = document.getElementById('reportsChart');
+      if (ctx) {
+        const chart = new Chart(ctx, {
+          type: 'line',
+          data: {
+            labels: ['Day 1','Day 2','Day 3','Day 4','Day 5','Day 6','Day 7'],
+            datasets: [{
+              label: 'Milk Yield (L)',
+              data: [4,5,6,3,6,4,4],
+              borderColor: '#159a6b',
+              backgroundColor: 'rgba(21,154,107,0.12)',
+              tension: 0.3,
+              fill: true,
+            }]
+          },
+          options: {
+            plugins: {legend:{display:false}},
+            scales: {
+              y: {beginAtZero:true}
+            }
+          }
+        });
+      }
+    </script>
+  </body>
+</html>

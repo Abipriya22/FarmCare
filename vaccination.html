@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vaccination | FarmCare — Livestock Manager</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="images.css">
+    <script src="js/auth.js" defer></script>
+    <script src="js/cattle.js" defer></script>
+    <script src="js/vaccination.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <img class="logo" src="images/newlogo.png" alt="FarmCare Logo">
+          <div class="brand-text">
+            <div class="title">FarmCare — Livestock Manager</div>
+            <div class="tag">Healthy herds. Better yield.</div>
+          </div>
+        </div>
+
+        <nav class="main-nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="cattle.html">Cattle</a></li>
+            <li class="active"><a href="vaccination.html">Vaccination</a></li>
+            <li><a href="diet.html">Diet</a></li>
+            <li><a href="reports.html">Reports</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-cta">
+          <button class="btn btn-outline logout-btn">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="vaccination-page">
+      <div class="container">
+        <div class="page-card">
+          <div class="page-head">
+            <h1>Vaccination Schedule</h1>
+            <a href="setreminder.html" class="btn set-reminder">Set Reminder</a>
+          </div>
+
+          <div class="schedule-grid">
+            <div class="schedule-card">
+              <h3>Upcoming</h3>
+              <ul class="upcoming-list">
+                <!-- populated by js/vaccination.js -->
+              </ul>
+            </div>
+
+            <div class="schedule-card">
+              <h3>Completed</h3>
+              <ul class="past-list">
+                <!-- populated by js/vaccination.js -->
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="copyright">© 2025 FarmCare — Built with <span class="heart">♥</span> for farmers</div>
+      </div>
+    </footer>
+  </body>
+</html>
